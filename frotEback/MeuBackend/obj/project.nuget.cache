@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "d8B4UfwGgEc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\thomas.vianna\\Documents\\VsCode\\frotEback\\MeuBackend\\MeuBackend.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\thomas.vianna\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.8\\microsoft.aspnetcore.openapi.9.0.8.nupkg.sha512",
+    "C:\\Users\\thomas.vianna\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}

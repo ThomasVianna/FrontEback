@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Frontend Simples</title>
+</head>
+<body>
+    <h1>Teste Frontend -> Backend C#</h1>
+
+    <button id="getBtn">Chamar GET</button>
+    <button id="postBtn">Chamar POST</button>
+
+    <input type="text" id="nameInput" placeholder="Seu nome">
+    <div id="result"></div>
+
+    <script>
+        const resultDiv = document.getElementById('result');
+
+        document.getElementById('getBtn').addEventListener('click', async () => {
+            const res = await fetch('https://localhost:5001/hello');
+            const data = await res.json();
+            resultDiv.innerText = data.message;
+        });
+
+        document.getElementById('postBtn').addEventListener('click', async () => {
+            const name = document.getElementById('nameInput').value;
+            const res = await fetch('https://localhost:5001/hello', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ name })
+            });
+            const data = await res.json();
+            resultDiv.innerText = data.message;
+        });
+    </script>
+</body>
+</html>
